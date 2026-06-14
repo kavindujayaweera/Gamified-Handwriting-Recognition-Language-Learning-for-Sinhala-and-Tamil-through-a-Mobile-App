@@ -1,0 +1,49 @@
+name: writebot_drawing
+description: "Combined Flutter project of writebot & drawing_app"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  audioplayers: ^6.4.0
+  tflite_flutter: ^0.11.0
+  path_provider: ^2.0.11
+  image: ^4.0.17
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    # writebot images
+    - assets/writebot.png
+    - assets/writebot1.png
+    - assets/writebot3.png
+
+    # writebot sounds
+    - assets/sounds/1.mp3
+    - assets/sounds/2.mp3
+    - assets/sounds/3.mp3
+    - assets/sounds/4.mp3
+    - assets/sounds/5.mp3
+
+    # drawing_app model files
+    - assets/sinhala_model_unquant.tflite
+    - assets/sinhala_labels.txt
+    - assets/model_unquant.tflite
+    - assets/labels.txt
+
+  fonts:
+    - family: Lobster
+      fonts:
+        - asset: assets/fonts/Lobster-Regular.ttf
